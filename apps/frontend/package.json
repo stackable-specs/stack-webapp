@@ -1,0 +1,57 @@
+{
+  "name": "@webapp/frontend",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage --passWithNoTests",
+    "test:e2e": "playwright test",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "test:storybook": "test-storybook",
+    "lint": "biome check src"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "react-router-dom": "7.15.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.59.1",
+    "@storybook/addon-a11y": "10.3.6",
+    "@storybook/addon-coverage": "^3.0.1",
+    "@storybook/addon-essentials": "8.6.14",
+    "@storybook/addon-interactions": "8.6.14",
+    "@storybook/react": "10.3.6",
+    "@storybook/react-vite": "10.3.6",
+    "@storybook/test": "8.6.15",
+    "@storybook/test-runner": "^0.24.3",
+    "@tailwindcss/vite": "^4.2.4",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.2",
+    "@testing-library/user-event": "14.6.1",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.2.0",
+    "@vitest/coverage-v8": "4.1.5",
+    "daisyui": "^5.5.19",
+    "jsdom": "29.1.1",
+    "msw": "2.14.4",
+    "msw-storybook-addon": "2.0.7",
+    "storybook": "10.3.6",
+    "tailwindcss": "^4.2.4",
+    "vite": "^7.3.3",
+    "vitest": "4.1.5"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}

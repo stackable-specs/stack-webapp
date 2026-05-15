@@ -1,0 +1,16 @@
+.tmp
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+.pnpm-store/
+.cache/
+.turbo/
+.playwright-cli/
+playwright-report/
+test-results/
+*.png
+apps/frontend/storybook-static
